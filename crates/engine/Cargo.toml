@@ -1,0 +1,9 @@
+[package]
+name = "engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MicroEmpires simulation core: world, nations, entities, combat, controllers. No I/O, no third-party dependencies."
+
+[dependencies]
+# Intentionally empty: the core is dependency-free by design (build reproducibility, no supply chain).

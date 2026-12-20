@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微帝国 MicroEmpires</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">微帝国 <span class="sub">MicroEmpires</span></div>
+  <div class="datebox"><span id="date">——</span><span id="clock">——</span></div>
+  <div class="speedbox">
+    <button data-speed="0" title="空格">⏸</button>
+    <button data-speed="1" class="on">1×</button>
+    <button data-speed="2">2×</button>
+    <button data-speed="4">4×</button>
+    <button data-speed="8">8×</button>
+    <button data-speed="16">16×</button>
+  </div>
+  <div class="toolbox">
+    <button id="btn-mode" title="M">地形</button>
+    <button id="btn-new">新世界</button>
+    <button id="btn-save">保存</button>
+    <button id="btn-load">读档</button>
+    <button id="btn-export">导出</button>
+    <button id="btn-import">导入</button>
+    <button id="btn-help" title="?">帮助</button>
+  </div>
+  <div class="fps" id="fps"></div>
+</header>
+
+<main id="stage">
+  <canvas id="view"></canvas>
+  <div id="minimap-wrap"><canvas id="minimap"></canvas><div id="mm-hint">小地图 · 点击跳转</div></div>
+</main>
+
+<aside id="nations">
+  <h2>列国</h2>
+  <div id="nation-list"></div>
+</aside>
+
+<aside id="info">
+  <div id="info-body"><p class="hint">点击地图上的生物 / 城市 / 军旗查看详情<br>每个国家可在面板中切换 控制方式</p></div>
+</aside>
+
+<footer id="ticker"><div id="ticker-inner"></div></footer>
+
+<div id="toasts"></div>
+
+<dialog id="dlg-new">
+  <h2>开辟新世界</h2>
+  <form id="form-new" method="dialog">
+    <label>世界名 <input name="name" value="微光大陆" maxlength="12"></label>
+    <label>种子 <input name="seed" value="20261221" pattern="[0-9]*"></label>
+    <label>地图尺寸
+      <select name="size"><option value="512">512（快）</option><option value="768" selected>768</option><option value="1024">1024（巨型）</option></select>
+    </label>
+    <label>国家数 <input name="nations" type="range" min="2" max="10" value="8"> <output id="out-nations">8</output></label>
+    <table id="ctrl-table"><thead><tr><th>国家</th><th>控制</th></tr></thead><tbody></tbody></table>
+    <menu><button value="cancel">取消</button><button id="btn-start" value="start" class="primary">启程</button></menu>
+  </form>
+</dialog>
+
+<dialog id="dlg-help">
+  <h2>操作指南</h2>
+  <div class="help-body">
+    <p><b>这是一个多国长期战争引擎。</b>各国由你指定的三种控制方式之一自主决策：本地规则、本地自进化神经网络（每赛季进化一代）、或大模型（浏览器直连任意 OpenAI 兼容端点）。</p>
+    <p><b>通用：</b>空格暂停；1-5 调速；M 切换 地形/势力 视图；F 跟随所选；Esc 取消选择。拖拽平移，滚轮缩放，小地图点击跳转。</p>
+    <p><b>观察：</b>点击查看 士兵/动物/城市/军队。城市面板显示 人口/存粮/忠诚/城墙/围城。国家面板可切换控制方式、查看神经网络进化曲线、配置 LLM。</p>
+    <p><b>干预：</b>国家面板里点「接管」，用 JSON 下达与 LLM 相同格式的指令（宣战/求和/征兵/军令/殖民）。</p>
+    <p><b>长期：</b>四季轮转，春种秋收；围城断粮可致开城；民怨积累会揭竿而起。每 7 天自动存档（IndexedDB），可导出 .memp 文件。</p>
+    <p class="warn">LLM 直连模式：API key 只存在浏览器本地（localStorage），请求由页面直接发出。生产环境请使用支持 CORS 的网关，并注意密钥暴露风险。</p>
+  </div>
+  <menu><button value="ok" class="primary">知道了</button></menu>
+</dialog>
+
+<dialog id="dlg-llm">
+  <h2 id="llm-title">LLM 控制</h2>
+  <form id="form-llm" method="dialog">
+    <label class="row"><input type="radio" name="mode" value="0" checked> 本地模拟（无需网络，开箱即用）</label>
+    <label class="row"><input type="radio" name="mode" value="1"> 真实端点（OpenAI 兼容 /v1/chat/completions）</label>
+    <label>接口地址 <input name="url" placeholder="https://api.openai.com/v1"></label>
+    <label>模型 <input name="model" placeholder="gpt-4o-mini / glm-4-flash …"></label>
+    <label>密钥 <input name="key" type="password" placeholder="仅存本机"></label>
+    <div class="grid2">
+      <label>温度 <input name="temperature" type="number" min="0" max="2" step="0.1" value="0.4"></label>
+      <label>超时(秒) <input name="timeout" type="number" min="2" max="120" value="20"></label>
+    </div>
+    <label>每日请求 <input name="calls" type="number" min="0" max="3" value="1"></label>
+    <menu><button value="cancel">取消</button><button value="ok" class="primary">保存</button></menu>
+  </form>
+</dialog>
+
+<dialog id="dlg-takeover">
+  <h2 id="tk-title">接管国家</h2>
+  <form id="form-takeover" method="dialog">
+    <p class="hint">与 LLM 相同的 JSON 指令格式。示例：</p>
+    <textarea name="answer" rows="12" spellcheck="false"></textarea>
+    <menu><button value="cancel">取消</button><button value="ok" class="primary">下达</button></menu>
+  </form>
+</dialog>
+
+<input type="file" id="file-import" accept=".memp" hidden>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7121 @@
+## bldg_keep_l3  (51x49, anchor 25,48)
+|                         #####                     |
+|                        #Lxxxx#                    |
+|                        #Lxxx#                     |
+|                        #L###                      |
+|                        #L#                        |
+|                        #L#                        |
+|                        #L#                        |
+|                 ##  ## #L#  ##  ##                |
+|                #MM##MM##MM##MM##MM#               |
+|                #LL##LL##LL##LL##LL#               |
+|                #MMMMMMMMMMMMMMMMMMM#              |
+|                #MMMMMMMMMMMMMMMMMLL#              |
+|                #MMMMMMMMMMMMMMLLMLL#              |
+|                #MMMMMMMMMMMMMMMMMLL#              |
+|      ##        #MMMMIMMMMIMMLMIMMLL#      ##      |
+|     #%*#       #MMMMIMMMMIMMMMIMMLL#     #%*#     |
+|     #%*#       #MMMMIMMMMIMMMMIMMLL#     #%*#     |
+|    #%#*+#      #MMMMMMMMMMMMMMMMMLL#    #%#*+#    |
+|   #%%##*+#     #MMMMMMMMMMMMMMMMMLL#   #%%##*+#   |
+|  #%%###**+#    #MMMMMMMMMMMMMMMMMLL#  #%%###**+#  |
+| #%%%###***+#   #MMMMMMMMMMMMMMMMMLL# #%%%###***+# |
+|#%%%%###***++#  #MMMMMMMMMMMMMMMMMLL##%%%%###***++#|
+| #MMMMMMMMMMM#  #MMMMMMMMMMMMMMMMMLL# #MMMMMMMMMMM#|
+|  #MLLLLLKKJ#   #MMMMMMMMMMMMMMMMMLL#  #MLLLLLKKJ# |
+|  #MLLLLLKKJ#   #MMMMMMMMMMMMMMMMMLL#  #MLLLLLKKJ# |
+|  #MLLLLLKKJ#   #MMMMMMMMMMMMMMMMMLL#  #MLLLLLKKJ# |
+|  #MLLLLLKKJ#   #MMMLLMMLLMMLLMMMMLL#  #MLLLLLKKJ# |
+|  #MLLLHLKKJ#   #MMMMMMMMMMMMMMMMMLL#  #MLLLHLKKJ# |
+|  #MLLLHLKKJ#   #MMMMMMMMMMMMMMLMMLL#  #MLLLHLKKJ# |
+|  #MLLLLLKKJ### #MMMMMMMMMMMLLMLMMLL####MLLLLLKKJ# |
+|  #MLLLLLKKJ#MM##MMMMIMMMMMMMMILMMML#MM#MLLLLLKKJ# |
+|  #MLLLLLKKJ#LL##LLMMIMMMMLMMMILMLLL#LL#MLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMIMMMMMMMMILMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMMMMMMMMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMMMMMMMMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMMMMMMMMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMMMMMMMMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMMMMMMMMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMM####MMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMK#K#K#MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMK#K#K#MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMK#K#K#MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMMKKKKKKMMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMLK#K#K#MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMM######MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMLL######MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJMMMMMMMMMMM######MMLMMMMMMMMMLLLLLKKJ# |
+|  #MLLLLLKKJKKKKKKKKKKK######KKKKKKKKKKKMLLLLLKKJ# |
+|   ##############################################  |
+
+## bldg_keep_l2  (42x28, anchor 21,27)
+|                                ###       |
+|                               #KKK#      |
+|         ##                    #MLN#      |
+|   ######yw#####################MLN####   |
+|  #yyyyyyxwwyyyyyyyyyyyyyyyyyyyyMLNyyyy#  |
+|  #yxxxyxxvwwxxxxyxxxxxxyxxxxxxyMLNxxww#  |
+| #yxxxyxxllvwwxxxxxxxxxxxxxxxxxxxxxxxxww# |
+| #ywwyxxlmmlvwwwwwxwwwxwwwxwwwxwwwxwwwvv# |
+|#yxxyxxlmmmmlvwwxxxxxyxxxxxxyxxxxxxyxxxww#|
+|#yxyxxlmmmmmmlvwwxxxxxxxxxxxxxxxxxxxxxxww#|
+|#yyxxlmmmmmmmmlvwwwwxwwwxwwwxwwwxwwwxwwvv#|
+|#yxxlmmmmmmmmmmlvwyxxxxxxyxxxxxxyxxxxxxww#|
+|#vxvmmmmmmmmmmmmvvvvvvvvvvvvvvvvvvvvvvvvv#|
+| #ooooooooooooooollllollllllllollllllllo# |
+| #oommmmmmommmmlommmmommmmmmmmommmmmmmlo# |
+| #oomoooomooooolooommomoooommmomoooommlo# |
+| #oomp@#omop@#olo#ommomp@#ommmomp@#ommlo# |
+| #oomp##omop##olo#ommomp##ommmomp##ommlo# |
+| #oommmmlmommmllomlmmommmmlmmmommmmlmmlo# |
+| #oommmmmmommmmlommmmommmmmmmmommmmmmmlo# |
+| #oooooooooooooooooooooooooooooooooooooo# |
+| #oomoooomooooolooommoopoopommomoooommlo# |
+| #oomp@#omop@#olo#ommoopoopommomp@#ommlo# |
+| #oomp##omop##olo#ommoopsspommomp##ommlo# |
+| #oommmmlmommmllomlmmoopoopommommmmlmmlo# |
+| #oommmmmmommmmlommmmoopoopommommmmmmmlo# |
+| #oollllllolllllolllloopoopollollllllllo# |
+|  ######################################  |
+
+## bldg_keep_l1  (26x26, anchor 13,25)
+|                ###       |
+|               #uuu#      |
+|               #xwv#      |
+|   #############xwv####   |
+|  #yyyyyyyyyyyyyxwvyyyy#  |
+|  #yxxxxxxyxxxxxxwvxxww#  |
+| #yxxxxxxxxxxxxxxxxxxxww# |
+| #ywwwxwwwxwwwxwwwxwwwvv# |
+|#yxxxxxyxxxxxxyxxxxxxyxww#|
+|#yxxxxxxxxxxxxxxxxxxxxxww#|
+|#vvvvvvvvvvvvvvvvvvvvvvvv#|
+| #llllllllllllllllllllll# |
+| #mmmmmmmmmmmmmmmmmmmmll# |
+| #mmmeppemmeppemmmeppell# |
+| #mmme@#emme@#emmme@#ell# |
+| #mmme##emme##emmme##ell# |
+| #mmme##emme##emmme##ell# |
+| #mmmllllmmllllmmmllllll# |
+| #kkkkkkkkkkkkkkkkkkkkkk# |
+| #mmmeppemmeppemmmmoomll# |
+| #mmme@#emme@#emmmoppoll# |
+| #mmme##emme##emmmoppoll# |
+| #mmme##emme##emmmopsoll# |
+| #mmmllllmmllllmmmoppoll# |
+| #LLLLLLLLLLLLLLLLoppoLL# |
+|  ######################  |
+
+## bldg_house_tile  (18x14, anchor 9,13)
+|  ##############  |
+| #ssssssssssssss# |
+| #ssrrrrrrsrrrqq# |
+|#srrrrrrrrrrrrrqq#|
+|#srqqqrqqqrqqqrpp#|
+|#srrrrrsrrrrrrsqq#|
+|#pppppppppppppppp#|
+| #LLLLLLLLLLLLLL# |
+| #NNNNNNNNNNNNMM# |
+| #NNNoooNNoooNMM# |
+| #NNNopoNNo@#NMM# |
+| #NNNopsNNo##NMM# |
+| #LLLopoLLLLLLLL# |
+|  ##############  |
+
+## bldg_house_slate  (18x14, anchor 9,13)
+|  ##############  |
+| #ssssssssssssss# |
+| #ssrrrrrrsrrrqq# |
+|#srrrrrrrrrrrrrqq#|
+|#srqqqrqqqrqqqrpp#|
+|#srrrrrsrrrrrrsqq#|
+|#pppppppppppppppp#|
+| #LLLLLLLLLLLLLL# |
+| #NNNNNNNNNNNNMM# |
+| #NNNoooNNoooNMM# |
+| #NNNopoNNo@#NMM# |
+| #NNNopsNNo##NMM# |
+| #LLLopoLLLLLLLL# |
+|  ##############  |
+
+## bldg_house_moss  (18x19, anchor 9,18)
+|     ###          |
+|    #KKK#         |
+|    #MLN#         |
+|   ##MLN#######   |
+|  #yyMLNyyyyyyy#  |
+|  #yxMLNxxyxxww#  |
+| #yxxxxxxxxxxxww# |
+| #ywwwxwwwxwwwvv# |
+|#yxxxxxyxxxxxxyww#|
+|#yxxxxxxxxxxxxxww#|
+|#vvvvvvvvvvvvvvvv#|
+| #ollllllolllllo# |
+| #ommmmmmooooolo# |
+| #omoooomooppolo# |
+| #omp@#omooppolo# |
+| #omp##omoopsolo# |
+| #ommmmlmooppolo# |
+| #ollllllooppolo# |
+|  ##############  |
+
+## bldg_house_straw  (18x15, anchor 9,14)
+|   ############   |
+|  #ssssssssssss#  |
+|  #srrrrrrsrrqq#  |
+| #srrrrrrrrrrrqq# |
+| #sqqqrqqqrqqqpp# |
+|#srrrrrsrrrrrrsqq#|
+|#srrrrrrrrrrrrrqq#|
+|#pppppppppppppppp#|
+| #kkkkkkkkkkkkkk# |
+| #mmmmmmmmmmmmll# |
+| #mmmooommooomll# |
+| #mmmo@#mmopomll# |
+| #mmmo##mmopsmll# |
+| #LLLLLLLLopoLLL# |
+|  ##############  |
+
+## bldg_house_plum  (18x14, anchor 9,13)
+|  ##############  |
+| #ssssssssssssss# |
+| #ssrrrrrrsrrrqq# |
+|#srrrrrrrrrrrrrqq#|
+|#srqqqrqqqrqqqrpp#|
+|#srrrrrsrrrrrrsqq#|
+|#pppppppppppppppp#|
+| #LLLLLLLLLLLLLL# |
+| #NNNNNNNNNNNNMM# |
+| #NNNoooNNoooNMM# |
+| #NNNopoNNo@#NMM# |
+| #NNNopsNNo##NMM# |
+| #LLLopoLLLLLLLL# |
+|  ##############  |
+
+## bldg_house_copper  (18x14, anchor 9,13)
+|  ##############  |
+| #ssssssssssssss# |
+| #ssrrrrrrsrrrqq# |
+|#srrrrrrrrrrrrrqq#|
+|#srqqqrqqqrqqqrpp#|
+|#srrrrrsrrrrrrsqq#|
+|#pppppppppppppppp#|
+| #LLLLLLLLLLLLLL# |
+| #NNNNNNNNNNNNMM# |
+| #NNNoooNNoooNMM# |
+| #NNNopoNNo@#NMM# |
+| #NNNopsNNo##NMM# |
+| #LLLopoLLLLLLLL# |
+|  ##############  |
+
+## bldg_temple  (46x37, anchor 23,36)
+|                      ##                      |
+|                     #rs#                     |
+|                     #r#                      |
+|                     #r##                     |
+|                   ##aaKK##                   |
+|                 ##aa@@JJKK##                 |
+|               ##aa@@LLLLJJKK##               |
+|             ##aa@@LLNNNNLLJJKK##             |
+|           ##aa@@LLNNNrNNNNLLJJKK##           |
+|         ##aa@@LLNNNNrsrNNNNNLLJJKK##         |
+|       ##aa@@LLNNNNNNNrNNNNNNNNLLJJKK##       |
+|     ##aa@@LLNNNNNNNNNNNNNNNNNNNNLLJJKK##     |
+|    #aa@@LLNNNNNNNNNNNNNNNNNNNNNNNNLLJJKK#    |
+|   #ar@LLNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLJrK#   |
+|   #@LLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLJ#   |
+|    #OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO#    |
+|    #MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM#    |
+|     #KKOOOOKOOOOKOOOOKKOOOOKOOOOKOOOOKK#     |
+|     #KKKOMKKKOMKKKOMKKKKOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOMKKKKOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOMKKKKOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOMKKKKOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOMKKKKOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOMqqqqOMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|     #KKKOMKKKOMKKKOM####OMKKKOMKKKOMKKK#     |
+|    #NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN#    |
+|   ##MMMMMMMMMMMMMMMLLLLLLMMMMMMMMMMMMMLL##   |
+|  #NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN#  |
+| ##MMMMMMMMMMMMMMMMMLLLLLLMMMMMMMMMMMMMMMLL## |
+|#NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN#|
+|#MMMMMMMMMMMMMMMMMMMLLLLLLMMMMMMMMMMMMMMMMMLL#|
+| ############################################ |
+
+## bldg_well  (10x10, anchor 5,9)
+|  ######  |
+| #xxxxxx# |
+|#xxxxxxwv#|
+| #p####p# |
+| #p#II#p# |
+| #NNMMLL# |
+|#NM#%%#LK#|
+|#NMMMMLLK#|
+| #MMLLKK# |
+|  ######  |
+
+## bldg_market  (34x34, anchor 17,33)
+| kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk |
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmm###########mm###########mmmmk|
+|kmmmm#xxOOxxOOx#mm#%%OO%%OO%#mlmmk|
+|kmmmm#xxOOxxOOx#mm#%%OO%%OO%#mmmmk|
+|kmmmm#xxMMxxMMx#mm#%%MM%%MM%#mmmmk|
+|kmmmm#p#######o#mm#p#######o#mmmmk|
+|kmlmm#pxx#ee@@o#mm#pss#jjDDo#mmmmk|
+|kmmmm#pqqqqqqqo#mm#pqqqqqqqo#mmmmk|
+|kmmmm#ppppppppo#mm#ppppppppo#mmmmk|
+|kmmmm#ppppppppo#mm#ppppppppo#mmmmk|
+|kmmmm###########mm###########mlmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmm###########mm###########mmmmk|
+|kmmmm#rrOOrrOOr#mm#eeOOeeOOe#mmmmk|
+|kmlmm#rrOOrrOOr#mm#eeOOeeOOe#mmmmk|
+|kmmmm#rrMMrrMMr#mm#eeMMeeMMe#mmmmk|
+|kmmmm#p#######o#mm#p#######o#mmmmk|
+|kmmmm#pee#@@xxo#mm#pjj#DDsso#mmmmk|
+|kmmmm#pqqqqqqqo#mm#pqqqqqqqo#mlmmk|
+|kmmmm#ppppppppo#mm#ppppppppo#mmmmk|
+|kmmmm#ppppppppo#mm#ppppppppo#mmmmk|
+|kmmmm###########mm###########mmmmk|
+|kmlmmmmmmmlmmmmmmmlmmmmmmmlmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmmmlmmmmmmmlmmmmmmmlmmmmmmmlmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+|kmlmmmmmmmlmmmmmmmlmmmmmmmlmmmmmmk|
+|kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk|
+| kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk |
+
+## bldg_granary  (24x25, anchor 12,24)
+|           ##           |
+|          #sq#          |
+|         #srqp#         |
+|        #ssrrqp#        |
+|       #ssrrrqqp#       |
+|       #ssrrrqqp#       |
+|      #sssrrrqqqp#      |
+|     #ssssrrrqqqpp#     |
+|    #ssssrrrrrqqqpp#    |
+|   #sssssrrrrrqqqqpp#   |
+|  #sssssrrrrrrqqqqppp#  |
+|  #sssssrrrrrrqqqqppp#  |
+| #ssssssrrrrrrqqqqqppp# |
+|#qppqppqppqppqppqppqppq#|
+| ##NMMMMMMMMMMMMLLLLK## |
+|  #NMMMMMMpppMMMLLLLK#  |
+|  #NMMMMMM###MMMLLLLK#  |
+|  #NMMMMMM###MMMLLLLK#  |
+|  #NMMMMMM###MMMLLLLK#  |
+|  #NMMMMMM###MqMLLLLK#  |
+|  #NMMMMMMMMMMqMLLLLK#  |
+|  #KKKKKKKKKKKqKKKKKK#  |
+|   #o##o##o##oq#o##o#   |
+|   #o##o##o##oq#o##o#   |
+|    #  #  #  ## #  #    |
+
+## bldg_barn  (32x17, anchor 16,16)
+|    ########################    |
+|   #KJJJJJJJJJJIIIIIIIIIIIII#   |
+|   #KJJJJJJJJJJIIIIIIIIIIIII#   |
+|  #KJJJJJJJJxxOOOOxvIIIIIIIII#  |
+| #KJJJJJJJJJxx####xvIIIIIIIIII# |
+| #KJJJJJJJJJxx####xvIIIIIIIIII# |
+|#KJJJJJJJJJJxx####xvIIIIIIIIIII#|
+|#KJJJJJJJJJJxxxxxxxvIIIIIIIIIII#|
+|#xxxxxxxxxxxxxxxxxxxxxxxxxxxxww#|
+|#xxxxxxxxxxxxxxxxxxxxxxxxxxxxww#|
+|#xxxxxxxxxxxOOOOOOOOxxxxxxxxxww#|
+|#xxxxxxxxxxxOvwOOwvOxxxxxxxxxww#|
+|#xxxxxxxxxxxOwOvvOwOxxxxxxxxxww#|
+|#xxxxxxxxxxxOwOvvOwOxxxxxxxxxww#|
+|#xxxxxxxxxxxOvwOOwvOxxxxxxxxxww#|
+|#wwwwwwwwwwwOwvwwvwOwwwwwwwwwww#|
+| ############################## |
+
+## bldg_stable  (28x16, anchor 14,15)
+|  ######################    |
+| #jjjjjjjjjjjjjjjjjjjjjj#   |
+| #jjiiiiiijiiiiiijiiiihh#   |
+|#jiiiiiiiiiiiiiiiiiiiiihh#  |
+|#jihhhihhhihhhihhhihhhi###  |
+|##########################  |
+| #iiiiiiiiiiiiiiiiiiiiii#   |
+| #kkkkkkkkkkkkkkkkkkkkjj#   |
+| #kk#####kk##p##k#####jj#   |
+| #kk#####kk#ppp#k#####jj#   |
+| #kk#####kk##pm#k#####jj#   |
+| #kkqqqqqkkqqqqqkqqqqqjj### |
+| #kkpppppkkpppppkpppppjjsss#|
+| #kkppoppkkppoppkppoppjjqqq#|
+| #iipppppiipppppipppppiirrr#|
+|  ######################### |
+
+## bldg_windmill  (25x30, anchor 12,29)
+|     #                   |
+|    #o#                  |
+|   #O#l#             #   |
+|  #o#O#l#           #o#  |
+|   #o#O#l#         #o#O# |
+|    #o#O#l#       #o#O#o#|
+|     #o#O#l#     #o#O#l# |
+|      #o#O#o##  #o#O#l#  |
+|       #o#OLLL##o#O#l#   |
+|        #oKKKKKo#O#l#    |
+|       #KKoKKKoKO#l#     |
+|      #JJJJoooJJJo#      |
+|       #Ommoomll##       |
+|      #oOmmomoll#        |
+|     #l#Omommmol#        |
+|    #l#OOommmmlo#        |
+|   #l#O#ommmmmOlo#       |
+|  #l#O#ommoooomOlo#      |
+| #l#O#oOmmo@#mllO#o#     |
+|#o#O#o#Ommo##mmllO#o#    |
+| #O#o##Ommmmmmmll#O#o#   |
+|  #o# #Ommmmmmmlll#O#o#  |
+|   #  #Ommmmmmmll#l#O#   |
+|     #Ommmmmmmmmll#o#    |
+|     #Ommmmmmmmmll##     |
+|     #Ommmooommmll#      |
+|     #Ommmopommmll#      |
+|     #Ommmopsmmmll#      |
+|     #Ommmopommmll#      |
+|      ############       |
+
+## wall_stone  (8x11, anchor 4,10)
+|## ## ##|
+|NN#NN#NN|
+|MM#MM#MM|
+|NNNNNNNN|
+|MMMLMMLM|
+|MMMMMMMM|
+|LMMMMLMM|
+|MMMMMMMM|
+|MLMMMMML|
+|KKKKKKKK|
+|########|
+
+## wall_gate  (12x18, anchor 6,17)
+| ####  #### |
+|#OOOO##NNNN#|
+| #NM#  #LK# |
+| #NM#  #LK# |
+| #NM####LK# |
+| #NMOOOOLK# |
+| #NMMMMMLK# |
+| #NMMMMMLK# |
+| #NMK#K#LK# |
+| #NMK#K#LK# |
+| #NMKKKKLK# |
+| #NMK#K#LK# |
+| #NMK#K#LK# |
+| #NMK#K#LK# |
+| #NM####LK# |
+| #NM####LK# |
+| #NM####LK# |
+|  ########  |
+
+## wall_tower  (16x32, anchor 8,31)
+|        #####   |
+|       #L%%%%#  |
+|       #L%%%#   |
+|       #L###    |
+|       #L#      |
+|       #L#      |
+| ##  ###L##  ## |
+|#MM##MM##MM##MM#|
+|#LL##LL##LL##LL#|
+|#MMMMMMMMMMMMMM#|
+|#KKKKKKKKKKKKKK#|
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLHLKKKJ# |
+| #MLLLLLHLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #KKKKKKKKKKKK# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLLLLKKKJ# |
+| #MLLLLoooKKKJ# |
+| #MLLLLopoKKKJ# |
+| #MLLLLopsKKKJ# |
+| #MLLLLopoKKKJ# |
+|  ############  |
+
+## vill_m_0  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+| PQSTURP |
+| PSPTPUP |
+|  PSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#PXP  |
+|  P#P##P |
+
+## vill_m_1  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+| PQSTURP |
+| PSPTPUP |
+|  PSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXTP|
+|PSZZZZZP |
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#PXP  |
+|   PP##P |
+
+## vill_m_2  (9x16, anchor 4,15)
+|   PP    |
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+| PQSTURP |
+| PSPTPUP |
+|  PSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+|  P#PXP  |
+|  P#P##P |
+
+## vill_m_3  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+| PQSTURP |
+| PSPTPUP |
+|  PSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSVVVXXYP|
+| PZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#P##P |
+|  P#PPP  |
+
+## vill_f_0  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+|PRQSTURP |
+|PRSPTPUP |
+|PRPSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#PXP  |
+|  P#P##P |
+
+## vill_f_1  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+|PRQSTURP |
+|PRSPTPUP |
+|PRPSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXTP|
+|PSZZZZZP |
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#PXP  |
+|   PP##P |
+
+## vill_f_2  (9x16, anchor 4,15)
+|   PP    |
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+|PRQSTURP |
+|PRSPTPUP |
+|PRPSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+|  P#PXP  |
+|  P#P##P |
+
+## vill_f_3  (9x16, anchor 4,15)
+|  PQRP   |
+|  PQRRP  |
+| PQQRRRP |
+|PRQSTURP |
+|PRSPTPUP |
+|PRPSTUP  |
+| PVVWXXP |
+|PWVVVXXYP|
+|PWVVVXXYP|
+|PSVVVXXYP|
+| PZZZZZTP|
+| PVVXWWP |
+| PVVWWWP |
+| PVVWWWP |
+|  P#P##P |
+|  P#PPP  |
+
+## deer_0  (12x12, anchor 6,11)
+|PP  PP      |
+| PPPP       |
+|  P=P       |
+| P===PP     |
+|PP====P     |
+|  P==+PPPPP |
+|  P*=+*+*+P |
+|   P*+#+##P%|
+|   P#####@P |
+|   P#P  P@P |
+|   P#P  P@P |
+|   PPP  PPP |
+
+## deer_1  (12x12, anchor 6,11)
+|PP  PP      |
+| PPPP       |
+|  P=P       |
+| P===PP     |
+|PP====P     |
+|  P==+PPPPP |
+|  P*=+*+*+P |
+|   P*+#+##P%|
+|   P#####@P |
+|   P#P  P@P |
+|   P#P  P@P |
+|   PPP  PPP |
+
+## deer_2  (12x12, anchor 6,11)
+|PP  PP      |
+| PPPP       |
+|  P=P       |
+| P===PP     |
+|PP====P     |
+|  P==+PPPPP |
+|  P*=+*+*+P |
+|   P*+#+##P%|
+|   P#####@P |
+|   P#P  P@P |
+|   P#P  P@P |
+|   PPP  PPP |
+
+## deer_3  (12x12, anchor 6,11)
+|PP  PP      |
+| PPPP       |
+|  P=P       |
+| P===PP     |
+|PP====P     |
+|  P==+PPPPP |
+|  P*=+*+*+P |
+|   P*+#+##P%|
+|   P#####@P |
+|   P#P  P@P |
+|   P#P  P@P |
+|   PPP  PPP |
+
+## wolf_0  (12x9, anchor 6,8)
+|        P P |
+|       PaPPP|
+|P      PaabP|
+|aP PPPPPaaaP|
+| PaaaaaabbbP|
+| PaabbbbbccP|
+|  PbbcccccP |
+|  PcP   PcP |
+|  PPP   PPP |
+
+## wolf_1  (12x9, anchor 6,8)
+|        P P |
+|       PaPPP|
+|P      PaabP|
+|aP PPPPPaaaP|
+| PaaaaaabbbP|
+| PaabbbbbccP|
+|  PbbcccccP |
+|  PcP   PcP |
+|  PPP   PPP |
+
+## wolf_2  (12x9, anchor 6,8)
+|        P P |
+|       PaPPP|
+|P      PaabP|
+|aP PPPPPaaaP|
+| PaaaaaabbbP|
+| PaabbbbbccP|
+|  PbbcccccP |
+|  PcP   PcP |
+|  PPP   PPP |
+
+## wolf_3  (12x9, anchor 6,8)
+|        P P |
+|       PaPPP|
+|P      PaabP|
+|aP PPPPPaaaP|
+| PaaaaaabbbP|
+| PaabbbbbccP|
+|  PbbcccccP |
+|  PcP   PcP |
+|  PPP   PPP |
+
+## bird_0  (5x4, anchor 2,3)
+| PPP |
+|P++Pd|
+| P##P|
+|  PP |
+
+## bird_1  (5x4, anchor 2,3)
+| PPP |
+|PddPe|
+| PffP|
+|  PP |
+
+## sheep_0  (13x8, anchor 6,7)
+|  PPPPPP     |
+| P%%%%%%PPPP |
+|P%%%%%%gPhhhP|
+|P%%%%%ggPhPhP|
+|P%%%ggggPhhhP|
+| PgggggggPPP |
+|  PhP  PhP   |
+|  PPP  PPP   |
+
+## sheep_1  (13x8, anchor 6,7)
+|  PPPPPP     |
+| P%%%%%%PPPP |
+|P%%%%%%gPhhhP|
+|P%%%%%ggPhPhP|
+|P%%%ggggPhhhP|
+| PgggggggPPP |
+| PhP    PhP  |
+| PPP    PPP  |
+
+## sheep_2  (13x8, anchor 6,7)
+|  PPPPPP     |
+| P%%%%%%P    |
+|P%%%%%%ggP   |
+|P%%%%%gggPPPP|
+|P%%%ggggPhhhP|
+| PggggggPhPhP|
+|  PhP  PPhhP |
+|  PPP   PPP  |
+
+## sheep_3  (13x8, anchor 6,7)
+|  PPPPPP     |
+| P%%%%%%PPPP |
+|P%%%%%%gPhhhP|
+|P%%%%%ggPhPhP|
+|P%%%ggggPhhhP|
+| PgggggggPPP |
+|  PhP  PhP   |
+|  PPP  PPP   |
+
+## cow_0  (14x9, anchor 7,8)
+|         P P  |
+| PPPPPPPPPhhP |
+|P%%%hh%%%P%h%P|
+|P%%hhh%%%%P%iP|
+|P%%%h%%gggPiiP|
+|Pg%%%%ggggPPPP|
+| PggggggggP   |
+| PhP PhP PhP  |
+| PPP PPP PPP  |
+
+## cow_1  (14x9, anchor 7,8)
+|         P P  |
+| PPPPPPPPPhhP |
+|P%%%hh%%%P%h%P|
+|P%%hhh%%%%P%iP|
+|P%%%h%%gggPiiP|
+|Pg%%%%ggggPPPP|
+| PggggggggP   |
+|  PhP PPhPP   |
+|  PPP  PPP    |
+
+## cow_2  (14x8, anchor 7,7)
+| PPPPPPPPPP   |
+|P%%%hh%%%%%P  |
+|P%%hhh%%%ggPP |
+|P%%%h%%gggPhhP|
+|Pg%%%%ggggP%hP|
+| PggggggggPiiP|
+| PhP PhP PPPP |
+| PPP PPP      |
+
+## cow_3  (14x9, anchor 7,8)
+|         P P  |
+| PPPPPPPPPhhP |
+|P%%%hh%%%P%h%P|
+|P%%hhh%%%%P%iP|
+|P%%%h%%gggPiiP|
+|Pg%%%%ggggPPPP|
+| PggggggggP   |
+| PhP PhP PhP  |
+| PPP PPP PPP  |
+
+## horse_0  (13x12, anchor 6,11)
+|         PP  |
+|        P+@P |
+|       P+++PP|
+|      P@+++#P|
+|     P@++PP#P|
+| PPPP@++#P P |
+|P@++++++##P  |
+|P@+++#####P  |
+| P+#####@@P  |
+| P#P P# P@P  |
+| P#P P# P@P  |
+| PPP PP PPP  |
+
+## horse_1  (13x12, anchor 6,11)
+|         PP  |
+|        P+@P |
+|       P+++PP|
+|      P@+++#P|
+|     P@++PP#P|
+| PPPP@++#P P |
+|P@++++++##P  |
+|P@+++#####P  |
+| P+#####@@P  |
+|  P#P P#@P   |
+|  P#P P#@P   |
+|  PPP PPPP   |
+
+## horse_2  (13x12, anchor 6,11)
+|         PP  |
+|        P+@P |
+|       P+++PP|
+|      P@+++#P|
+|     P@++PP#P|
+| PPPP@++#P P |
+|P@++++++##P  |
+|P@+++#####P  |
+| P+#####@@P  |
+| P#P P# P@P  |
+| P#P P# P@P  |
+| PPP PP PPP  |
+
+## horse_3  (13x12, anchor 6,11)
+|         PP  |
+|        P+@P |
+|       P+++PP|
+|      P@+++#P|
+|     P@++PP#P|
+| PPPP@++#P P |
+|P@++++++##P  |
+|P@+++#####P  |
+| P+#####@@P  |
+|  P#P P#@P   |
+|  P#P P#@P   |
+|  PPP PPPP   |
+
+## chicken_0  (8x9, anchor 4,8)
+|    PP  |
+|   PjjP |
+|  P%%%PP|
+|  P%P%dP|
+|PP%%%%PP|
+|P%%%%gP |
+| PggggP |
+|  PdPdP |
+|  PP PP |
+
+## chicken_1  (8x9, anchor 4,8)
+|    PP  |
+|   PjjP |
+|  P%%%PP|
+|  P%P%dP|
+|PP%%%%PP|
+|P%%%%gP |
+| PggggP |
+|  PdP P |
+|  PP  dP|
+
+## chicken_2  (8x9, anchor 4,8)
+|    PP  |
+|   PjjP |
+|  P%%%PP|
+|  P%P%dP|
+|PP%%%%PP|
+|P%%%%gP |
+| PggggP |
+|  PdPdP |
+|  PP PP |
+
+## chicken_3  (8x9, anchor 4,8)
+|    PP  |
+|   PjjP |
+|  P%%%PP|
+|  P%P%dP|
+|PP%%%%PP|
+|P%%%%gP |
+| PggggP |
+|  PdP P |
+|  PP  dP|
+
+## u0_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| ###klj##N#|
+|#**######M#|
+| ##*###*#N#|
+|#*#*###*#M#|
+| ##*###*#N#|
+|  #*###*#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u0_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| ###klj##N#|
+|#**######M#|
+| ##*###*#N#|
+|#*#*###*#M#|
+| ##*###*#N#|
+|  #*###*#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u0_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| ###klj##N#|
+|#**######M#|
+| ##*###*#N#|
+|#*#*###*#M#|
+| ##*###*#N#|
+|  #*###*#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u0_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| ###klj##N#|
+|#**######M#|
+| ##*###*#N#|
+|#*#*###*#M#|
+| ##*###*#N#|
+|  #*###*#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u0_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| ###klj##N#|
+|#**######N#|
+| ##*###*## |
+|#*#*###*#  |
+| ##*###*#  |
+|  #*###*#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u0_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|#######j#|
+|#*###*#i#|
+|#*###*#j#|
+|#*###*#j#|
+|#*###*#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u0_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|#######j#|
+|#*###*#i#|
+|#*###*#j#|
+|#*###*#j#|
+|#*###*#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u0_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|#######j#|
+|#*###*#i#|
+|#*###*#j#|
+|#*###*#j#|
+|#*###*#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u0_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|#######j#|
+|#*###*#i#|
+|#*###*#j#|
+|#*###*#j#|
+|#*###*#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u0_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|#######j#|
+|#*###*#i#|
+|#*###*#j#|
+|#*###*#j#|
+|#*###*#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u0_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj######|
+|#qj*###*#|
+| #j*###*#|
+|  #j###*#|
+|  #*###*#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u0_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj######|
+|#qj*###*#|
+| #j*###*#|
+|  #j###*#|
+|  #*###*#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u0_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj######|
+|#qj*###*#|
+| #j*###*#|
+|  #j###*#|
+|  #*###*#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u0_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj######|
+|#qj*###*#|
+| #j*###*#|
+|  #j###*#|
+|  #*###*#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u0_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qj*###*#|
+| #j*###*#|
+|  #j###*#|
+|  #*###*#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u0_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #*##  #j#j##|
+|  #   #### #j#k## |
+| ##########j#k#   |
+|###kkkk**kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u0_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #*##  #j#j##|
+|  #   #### #j#k## |
+| ##########j#k#   |
+|###kkkk**kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u0_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #*##  #j#j##|
+|  #   #### #j#k## |
+| ##########j#k#   |
+|###kkkk**kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u0_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #*##  #j#j##|
+|  #   #### #j#k## |
+| ##########j#k#   |
+|###kkkk**kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u0_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #*##   ##j##|
+|  #   ####  ##k## |
+| ############k#   |
+|###kkkk**kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u0_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u0_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u0_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u0_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u0_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u0_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u0_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u0_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u0_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u0_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u0_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|#######|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u0_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|#######|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u0_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|#######|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u0_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|#######|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u0_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|#######|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+|#*###*#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_0  (7x17, anchor 3,16)
+| #r### |
+| #j##*#|
+| #j##*#|
+| #j**# |
+| #j*#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u1_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #x#klj##N#|
+|#ww##x###M#|
+| #xwxxxw#N#|
+|#w#wxxxw#M#|
+| ##wxxxw#N#|
+|  #wxxxw#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u1_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #x#klj##N#|
+|#ww##x###M#|
+| #xwxxxw#N#|
+|#w#wxxxw#M#|
+| ##wxxxw#N#|
+|  #wxxxw#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u1_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #x#klj##N#|
+|#ww##x###M#|
+| #xwxxxw#N#|
+|#w#wxxxw#M#|
+| ##wxxxw#N#|
+|  #wxxxw#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u1_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #x#klj##N#|
+|#ww##x###M#|
+| #xwxxxw#N#|
+|#w#wxxxw#M#|
+| ##wxxxw#N#|
+|  #wxxxw#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u1_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #x#klj##N#|
+|#ww##x###N#|
+| #xwxxxw## |
+|#w#wxxxw#  |
+| ##wxxxw#  |
+|  #wxxxw#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u1_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###x###j#|
+|#wxxxw#i#|
+|#wxxxw#j#|
+|#wxxxw#j#|
+|#wxxxw#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u1_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###x###j#|
+|#wxxxw#i#|
+|#wxxxw#j#|
+|#wxxxw#j#|
+|#wxxxw#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u1_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###x###j#|
+|#wxxxw#i#|
+|#wxxxw#j#|
+|#wxxxw#j#|
+|#wxxxw#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u1_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###x###j#|
+|#wxxxw#i#|
+|#wxxxw#j#|
+|#wxxxw#j#|
+|#wxxxw#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u1_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###x###j#|
+|#wxxxw#i#|
+|#wxxxw#j#|
+|#wxxxw#j#|
+|#wxxxw#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u1_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##x###|
+|#qjwxxxw#|
+| #jwxxxw#|
+|  #jxxxw#|
+|  #wxxxw#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u1_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##x###|
+|#qjwxxxw#|
+| #jwxxxw#|
+|  #jxxxw#|
+|  #wxxxw#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u1_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##x###|
+|#qjwxxxw#|
+| #jwxxxw#|
+|  #jxxxw#|
+|  #wxxxw#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u1_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##x###|
+|#qjwxxxw#|
+| #jwxxxw#|
+|  #jxxxw#|
+|  #wxxxw#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u1_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjwxxxw#|
+| #jwxxxw#|
+|  #jxxxw#|
+|  #wxxxw#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u1_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #wx#  #j#j##|
+|  #   #xx# #j#k## |
+| ######xx##j#k#   |
+|###kkkkwwkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u1_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #wx#  #j#j##|
+|  #   #xx# #j#k## |
+| ######xx##j#k#   |
+|###kkkkwwkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u1_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #wx#  #j#j##|
+|  #   #xx# #j#k## |
+| ######xx##j#k#   |
+|###kkkkwwkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u1_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #wx#  #j#j##|
+|  #   #xx# #j#k## |
+| ######xx##j#k#   |
+|###kkkkwwkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u1_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #wx#   ##j##|
+|  #   #xx#  ##k## |
+| ######xx####k#   |
+|###kkkkwwkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u1_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u1_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u1_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u1_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u1_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u1_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u1_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u1_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u1_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u1_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u1_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###x###|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u1_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###x###|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u1_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###x###|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u1_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###x###|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u1_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###x###|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+|#wxxxw#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_1  (7x17, anchor 3,16)
+| #r### |
+| #jxxw#|
+| #jxxw#|
+| #jww# |
+| #jw#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u2_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #e#klj##N#|
+|#dd##e###M#|
+| #edeeed#N#|
+|#d#deeed#M#|
+| ##deeed#N#|
+|  #deeed#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u2_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #e#klj##N#|
+|#dd##e###M#|
+| #edeeed#N#|
+|#d#deeed#M#|
+| ##deeed#N#|
+|  #deeed#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u2_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #e#klj##N#|
+|#dd##e###M#|
+| #edeeed#N#|
+|#d#deeed#M#|
+| ##deeed#N#|
+|  #deeed#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u2_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #e#klj##N#|
+|#dd##e###M#|
+| #edeeed#N#|
+|#d#deeed#M#|
+| ##deeed#N#|
+|  #deeed#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u2_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #e#klj##N#|
+|#dd##e###N#|
+| #edeeed## |
+|#d#deeed#  |
+| ##deeed#  |
+|  #deeed#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u2_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###e###j#|
+|#deeed#i#|
+|#deeed#j#|
+|#deeed#j#|
+|#deeed#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u2_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###e###j#|
+|#deeed#i#|
+|#deeed#j#|
+|#deeed#j#|
+|#deeed#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u2_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###e###j#|
+|#deeed#i#|
+|#deeed#j#|
+|#deeed#j#|
+|#deeed#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u2_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###e###j#|
+|#deeed#i#|
+|#deeed#j#|
+|#deeed#j#|
+|#deeed#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u2_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###e###j#|
+|#deeed#i#|
+|#deeed#j#|
+|#deeed#j#|
+|#deeed#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u2_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##e###|
+|#qjdeeed#|
+| #jdeeed#|
+|  #jeeed#|
+|  #deeed#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u2_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##e###|
+|#qjdeeed#|
+| #jdeeed#|
+|  #jeeed#|
+|  #deeed#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u2_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##e###|
+|#qjdeeed#|
+| #jdeeed#|
+|  #jeeed#|
+|  #deeed#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u2_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##e###|
+|#qjdeeed#|
+| #jdeeed#|
+|  #jeeed#|
+|  #deeed#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u2_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjdeeed#|
+| #jdeeed#|
+|  #jeeed#|
+|  #deeed#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u2_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #de#  #j#j##|
+|  #   #ee# #j#k## |
+| ######ee##j#k#   |
+|###kkkkddkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u2_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #de#  #j#j##|
+|  #   #ee# #j#k## |
+| ######ee##j#k#   |
+|###kkkkddkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u2_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #de#  #j#j##|
+|  #   #ee# #j#k## |
+| ######ee##j#k#   |
+|###kkkkddkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u2_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #de#  #j#j##|
+|  #   #ee# #j#k## |
+| ######ee##j#k#   |
+|###kkkkddkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u2_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #de#   ##j##|
+|  #   #ee#  ##k## |
+| ######ee####k#   |
+|###kkkkddkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u2_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u2_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u2_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u2_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u2_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u2_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u2_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u2_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u2_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u2_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u2_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###e###|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u2_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###e###|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u2_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###e###|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u2_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###e###|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u2_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###e###|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+|#deeed#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_2  (7x17, anchor 3,16)
+| #r### |
+| #jeed#|
+| #jeed#|
+| #jdd# |
+| #jd#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u3_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #M#klj##N#|
+|#LL##M###M#|
+| #MLMMML#N#|
+|#L#LMMML#M#|
+| ##LMMML#N#|
+|  #LMMML#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u3_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #M#klj##N#|
+|#LL##M###M#|
+| #MLMMML#N#|
+|#L#LMMML#M#|
+| ##LMMML#N#|
+|  #LMMML#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u3_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #M#klj##N#|
+|#LL##M###M#|
+| #MLMMML#N#|
+|#L#LMMML#M#|
+| ##LMMML#N#|
+|  #LMMML#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u3_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #M#klj##N#|
+|#LL##M###M#|
+| #MLMMML#N#|
+|#L#LMMML#M#|
+| ##LMMML#N#|
+|  #LMMML#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u3_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #M#klj##N#|
+|#LL##M###N#|
+| #MLMMML## |
+|#L#LMMML#  |
+| ##LMMML#  |
+|  #LMMML#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u3_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###M###j#|
+|#LMMML#i#|
+|#LMMML#j#|
+|#LMMML#j#|
+|#LMMML#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u3_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###M###j#|
+|#LMMML#i#|
+|#LMMML#j#|
+|#LMMML#j#|
+|#LMMML#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u3_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###M###j#|
+|#LMMML#i#|
+|#LMMML#j#|
+|#LMMML#j#|
+|#LMMML#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u3_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###M###j#|
+|#LMMML#i#|
+|#LMMML#j#|
+|#LMMML#j#|
+|#LMMML#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u3_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###M###j#|
+|#LMMML#i#|
+|#LMMML#j#|
+|#LMMML#j#|
+|#LMMML#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u3_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##M###|
+|#qjLMMML#|
+| #jLMMML#|
+|  #jMMML#|
+|  #LMMML#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u3_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##M###|
+|#qjLMMML#|
+| #jLMMML#|
+|  #jMMML#|
+|  #LMMML#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u3_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##M###|
+|#qjLMMML#|
+| #jLMMML#|
+|  #jMMML#|
+|  #LMMML#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u3_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##M###|
+|#qjLMMML#|
+| #jLMMML#|
+|  #jMMML#|
+|  #LMMML#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u3_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjLMMML#|
+| #jLMMML#|
+|  #jMMML#|
+|  #LMMML#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u3_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #LM#  #j#j##|
+|  #   #MM# #j#k## |
+| ######MM##j#k#   |
+|###kkkkLLkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u3_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #LM#  #j#j##|
+|  #   #MM# #j#k## |
+| ######MM##j#k#   |
+|###kkkkLLkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u3_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #LM#  #j#j##|
+|  #   #MM# #j#k## |
+| ######MM##j#k#   |
+|###kkkkLLkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u3_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #LM#  #j#j##|
+|  #   #MM# #j#k## |
+| ######MM##j#k#   |
+|###kkkkLLkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u3_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #LM#   ##j##|
+|  #   #MM#  ##k## |
+| ######MM####k#   |
+|###kkkkLLkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u3_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u3_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u3_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u3_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u3_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u3_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u3_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u3_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u3_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u3_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u3_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###M###|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u3_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###M###|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u3_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###M###|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u3_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###M###|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u3_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###M###|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+|#LMMML#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_3  (7x17, anchor 3,16)
+| #r### |
+| #jMML#|
+| #jMML#|
+| #jLL# |
+| #jL#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u4_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #r#klj##N#|
+|#qq##r###M#|
+| #rqrrrq#N#|
+|#q#qrrrq#M#|
+| ##qrrrq#N#|
+|  #qrrrq#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u4_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #r#klj##N#|
+|#qq##r###M#|
+| #rqrrrq#N#|
+|#q#qrrrq#M#|
+| ##qrrrq#N#|
+|  #qrrrq#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u4_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #r#klj##N#|
+|#qq##r###M#|
+| #rqrrrq#N#|
+|#q#qrrrq#M#|
+| ##qrrrq#N#|
+|  #qrrrq#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u4_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #r#klj##N#|
+|#qq##r###M#|
+| #rqrrrq#N#|
+|#q#qrrrq#M#|
+| ##qrrrq#N#|
+|  #qrrrq#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u4_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #r#klj##N#|
+|#qq##r###N#|
+| #rqrrrq## |
+|#q#qrrrq#  |
+| ##qrrrq#  |
+|  #qrrrq#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u4_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###r###j#|
+|#qrrrq#i#|
+|#qrrrq#j#|
+|#qrrrq#j#|
+|#qrrrq#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u4_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###r###j#|
+|#qrrrq#i#|
+|#qrrrq#j#|
+|#qrrrq#j#|
+|#qrrrq#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u4_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###r###j#|
+|#qrrrq#i#|
+|#qrrrq#j#|
+|#qrrrq#j#|
+|#qrrrq#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u4_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###r###j#|
+|#qrrrq#i#|
+|#qrrrq#j#|
+|#qrrrq#j#|
+|#qrrrq#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u4_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###r###j#|
+|#qrrrq#i#|
+|#qrrrq#j#|
+|#qrrrq#j#|
+|#qrrrq#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u4_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##r###|
+|#qjqrrrq#|
+| #jqrrrq#|
+|  #jrrrq#|
+|  #qrrrq#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u4_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##r###|
+|#qjqrrrq#|
+| #jqrrrq#|
+|  #jrrrq#|
+|  #qrrrq#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u4_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##r###|
+|#qjqrrrq#|
+| #jqrrrq#|
+|  #jrrrq#|
+|  #qrrrq#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u4_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##r###|
+|#qjqrrrq#|
+| #jqrrrq#|
+|  #jrrrq#|
+|  #qrrrq#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u4_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjqrrrq#|
+| #jqrrrq#|
+|  #jrrrq#|
+|  #qrrrq#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u4_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #qr#  #j#j##|
+|  #   #rr# #j#k## |
+| ######rr##j#k#   |
+|###kkkkqqkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u4_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #qr#  #j#j##|
+|  #   #rr# #j#k## |
+| ######rr##j#k#   |
+|###kkkkqqkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u4_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #qr#  #j#j##|
+|  #   #rr# #j#k## |
+| ######rr##j#k#   |
+|###kkkkqqkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u4_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #qr#  #j#j##|
+|  #   #rr# #j#k## |
+| ######rr##j#k#   |
+|###kkkkqqkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u4_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #qr#   ##j##|
+|  #   #rr#  ##k## |
+| ######rr####k#   |
+|###kkkkqqkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u4_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u4_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u4_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u4_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u4_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u4_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u4_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u4_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u4_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u4_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u4_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###r###|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u4_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###r###|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u4_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###r###|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u4_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###r###|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u4_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###r###|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+|#qrrrq#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_4  (7x17, anchor 3,16)
+| #r### |
+| #jrrq#|
+| #jrrq#|
+| #jqq# |
+| #jq#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u5_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #f#klj##N#|
+|#ee##f###M#|
+| #fefffe#N#|
+|#e#efffe#M#|
+| ##efffe#N#|
+|  #efffe#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u5_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #f#klj##N#|
+|#ee##f###M#|
+| #fefffe#N#|
+|#e#efffe#M#|
+| ##efffe#N#|
+|  #efffe#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u5_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #f#klj##N#|
+|#ee##f###M#|
+| #fefffe#N#|
+|#e#efffe#M#|
+| ##efffe#N#|
+|  #efffe#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u5_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #f#klj##N#|
+|#ee##f###M#|
+| #fefffe#N#|
+|#e#efffe#M#|
+| ##efffe#N#|
+|  #efffe#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u5_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #f#klj##N#|
+|#ee##f###N#|
+| #fefffe## |
+|#e#efffe#  |
+| ##efffe#  |
+|  #efffe#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u5_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###f###j#|
+|#efffe#i#|
+|#efffe#j#|
+|#efffe#j#|
+|#efffe#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u5_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###f###j#|
+|#efffe#i#|
+|#efffe#j#|
+|#efffe#j#|
+|#efffe#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u5_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###f###j#|
+|#efffe#i#|
+|#efffe#j#|
+|#efffe#j#|
+|#efffe#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u5_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###f###j#|
+|#efffe#i#|
+|#efffe#j#|
+|#efffe#j#|
+|#efffe#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u5_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###f###j#|
+|#efffe#i#|
+|#efffe#j#|
+|#efffe#j#|
+|#efffe#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u5_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##f###|
+|#qjefffe#|
+| #jefffe#|
+|  #jfffe#|
+|  #efffe#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u5_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##f###|
+|#qjefffe#|
+| #jefffe#|
+|  #jfffe#|
+|  #efffe#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u5_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##f###|
+|#qjefffe#|
+| #jefffe#|
+|  #jfffe#|
+|  #efffe#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u5_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##f###|
+|#qjefffe#|
+| #jefffe#|
+|  #jfffe#|
+|  #efffe#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u5_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjefffe#|
+| #jefffe#|
+|  #jfffe#|
+|  #efffe#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u5_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #ef#  #j#j##|
+|  #   #ff# #j#k## |
+| ######ff##j#k#   |
+|###kkkkeekkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u5_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #ef#  #j#j##|
+|  #   #ff# #j#k## |
+| ######ff##j#k#   |
+|###kkkkeekkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u5_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #ef#  #j#j##|
+|  #   #ff# #j#k## |
+| ######ff##j#k#   |
+|###kkkkeekkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u5_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #ef#  #j#j##|
+|  #   #ff# #j#k## |
+| ######ff##j#k#   |
+|###kkkkeekkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u5_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #ef#   ##j##|
+|  #   #ff#  ##k## |
+| ######ff####k#   |
+|###kkkkeekkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u5_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u5_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u5_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u5_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u5_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u5_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u5_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u5_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u5_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u5_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u5_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###f###|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u5_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###f###|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u5_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###f###|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u5_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###f###|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u5_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###f###|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+|#efffe#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_5  (7x17, anchor 3,16)
+| #r### |
+| #jffe#|
+| #jffe#|
+| #jee# |
+| #je#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u6_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #B#klj##N#|
+|#AA##B###M#|
+| #BABBBA#N#|
+|#A#ABBBA#M#|
+| ##ABBBA#N#|
+|  #ABBBA#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u6_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #B#klj##N#|
+|#AA##B###M#|
+| #BABBBA#N#|
+|#A#ABBBA#M#|
+| ##ABBBA#N#|
+|  #ABBBA#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u6_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #B#klj##N#|
+|#AA##B###M#|
+| #BABBBA#N#|
+|#A#ABBBA#M#|
+| ##ABBBA#N#|
+|  #ABBBA#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u6_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #B#klj##N#|
+|#AA##B###M#|
+| #BABBBA#N#|
+|#A#ABBBA#M#|
+| ##ABBBA#N#|
+|  #ABBBA#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u6_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #B#klj##N#|
+|#AA##B###N#|
+| #BABBBA## |
+|#A#ABBBA#  |
+| ##ABBBA#  |
+|  #ABBBA#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u6_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###B###j#|
+|#ABBBA#i#|
+|#ABBBA#j#|
+|#ABBBA#j#|
+|#ABBBA#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u6_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###B###j#|
+|#ABBBA#i#|
+|#ABBBA#j#|
+|#ABBBA#j#|
+|#ABBBA#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u6_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###B###j#|
+|#ABBBA#i#|
+|#ABBBA#j#|
+|#ABBBA#j#|
+|#ABBBA#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u6_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###B###j#|
+|#ABBBA#i#|
+|#ABBBA#j#|
+|#ABBBA#j#|
+|#ABBBA#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u6_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###B###j#|
+|#ABBBA#i#|
+|#ABBBA#j#|
+|#ABBBA#j#|
+|#ABBBA#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u6_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##B###|
+|#qjABBBA#|
+| #jABBBA#|
+|  #jBBBA#|
+|  #ABBBA#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u6_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##B###|
+|#qjABBBA#|
+| #jABBBA#|
+|  #jBBBA#|
+|  #ABBBA#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u6_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##B###|
+|#qjABBBA#|
+| #jABBBA#|
+|  #jBBBA#|
+|  #ABBBA#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u6_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##B###|
+|#qjABBBA#|
+| #jABBBA#|
+|  #jBBBA#|
+|  #ABBBA#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u6_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjABBBA#|
+| #jABBBA#|
+|  #jBBBA#|
+|  #ABBBA#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u6_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #AB#  #j#j##|
+|  #   #BB# #j#k## |
+| ######BB##j#k#   |
+|###kkkkAAkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u6_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #AB#  #j#j##|
+|  #   #BB# #j#k## |
+| ######BB##j#k#   |
+|###kkkkAAkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u6_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #AB#  #j#j##|
+|  #   #BB# #j#k## |
+| ######BB##j#k#   |
+|###kkkkAAkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u6_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #AB#  #j#j##|
+|  #   #BB# #j#k## |
+| ######BB##j#k#   |
+|###kkkkAAkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u6_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #AB#   ##j##|
+|  #   #BB#  ##k## |
+| ######BB####k#   |
+|###kkkkAAkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u6_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u6_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u6_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u6_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u6_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u6_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u6_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u6_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u6_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u6_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u6_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###B###|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u6_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###B###|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u6_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###B###|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u6_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###B###|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u6_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###B###|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+|#ABBBA#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_6  (7x17, anchor 3,16)
+| #r### |
+| #jBBA#|
+| #jBBA#|
+| #jAA# |
+| #jA#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u7_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #c#klj##N#|
+|#bb##c###M#|
+| #cbcccb#N#|
+|#b#bcccb#M#|
+| ##bcccb#N#|
+|  #bcccb#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u7_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #c#klj##N#|
+|#bb##c###M#|
+| #cbcccb#N#|
+|#b#bcccb#M#|
+| ##bcccb#N#|
+|  #bcccb#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u7_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #c#klj##N#|
+|#bb##c###M#|
+| #cbcccb#N#|
+|#b#bcccb#M#|
+| ##bcccb#N#|
+|  #bcccb#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u7_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #c#klj##N#|
+|#bb##c###M#|
+| #cbcccb#N#|
+|#b#bcccb#M#|
+| ##bcccb#N#|
+|  #bcccb#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u7_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #c#klj##N#|
+|#bb##c###N#|
+| #cbcccb## |
+|#b#bcccb#  |
+| ##bcccb#  |
+|  #bcccb#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u7_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###c###j#|
+|#bcccb#i#|
+|#bcccb#j#|
+|#bcccb#j#|
+|#bcccb#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u7_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###c###j#|
+|#bcccb#i#|
+|#bcccb#j#|
+|#bcccb#j#|
+|#bcccb#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u7_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###c###j#|
+|#bcccb#i#|
+|#bcccb#j#|
+|#bcccb#j#|
+|#bcccb#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u7_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###c###j#|
+|#bcccb#i#|
+|#bcccb#j#|
+|#bcccb#j#|
+|#bcccb#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u7_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###c###j#|
+|#bcccb#i#|
+|#bcccb#j#|
+|#bcccb#j#|
+|#bcccb#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u7_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##c###|
+|#qjbcccb#|
+| #jbcccb#|
+|  #jcccb#|
+|  #bcccb#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u7_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##c###|
+|#qjbcccb#|
+| #jbcccb#|
+|  #jcccb#|
+|  #bcccb#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u7_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##c###|
+|#qjbcccb#|
+| #jbcccb#|
+|  #jcccb#|
+|  #bcccb#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u7_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##c###|
+|#qjbcccb#|
+| #jbcccb#|
+|  #jcccb#|
+|  #bcccb#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u7_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjbcccb#|
+| #jbcccb#|
+|  #jcccb#|
+|  #bcccb#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u7_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #bc#  #j#j##|
+|  #   #cc# #j#k## |
+| ######cc##j#k#   |
+|###kkkkbbkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u7_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #bc#  #j#j##|
+|  #   #cc# #j#k## |
+| ######cc##j#k#   |
+|###kkkkbbkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u7_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #bc#  #j#j##|
+|  #   #cc# #j#k## |
+| ######cc##j#k#   |
+|###kkkkbbkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u7_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #bc#  #j#j##|
+|  #   #cc# #j#k## |
+| ######cc##j#k#   |
+|###kkkkbbkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u7_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #bc#   ##j##|
+|  #   #cc#  ##k## |
+| ######cc####k#   |
+|###kkkkbbkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u7_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u7_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u7_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u7_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u7_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u7_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u7_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u7_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u7_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u7_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u7_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###c###|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u7_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###c###|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u7_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###c###|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u7_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###c###|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u7_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###c###|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+|#bcccb#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_7  (7x17, anchor 3,16)
+| #r### |
+| #jccb#|
+| #jccb#|
+| #jbb# |
+| #jb#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u8_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #q#klj##N#|
+|#pp##q###M#|
+| #qpqqqp#N#|
+|#p#pqqqp#M#|
+| ##pqqqp#N#|
+|  #pqqqp#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u8_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #q#klj##N#|
+|#pp##q###M#|
+| #qpqqqp#N#|
+|#p#pqqqp#M#|
+| ##pqqqp#N#|
+|  #pqqqp#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u8_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #q#klj##N#|
+|#pp##q###M#|
+| #qpqqqp#N#|
+|#p#pqqqp#M#|
+| ##pqqqp#N#|
+|  #pqqqp#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u8_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #q#klj##N#|
+|#pp##q###M#|
+| #qpqqqp#N#|
+|#p#pqqqp#M#|
+| ##pqqqp#N#|
+|  #pqqqp#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u8_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #q#klj##N#|
+|#pp##q###N#|
+| #qpqqqp## |
+|#p#pqqqp#  |
+| ##pqqqp#  |
+|  #pqqqp#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u8_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###q###j#|
+|#pqqqp#i#|
+|#pqqqp#j#|
+|#pqqqp#j#|
+|#pqqqp#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u8_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###q###j#|
+|#pqqqp#i#|
+|#pqqqp#j#|
+|#pqqqp#j#|
+|#pqqqp#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u8_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###q###j#|
+|#pqqqp#i#|
+|#pqqqp#j#|
+|#pqqqp#j#|
+|#pqqqp#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u8_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###q###j#|
+|#pqqqp#i#|
+|#pqqqp#j#|
+|#pqqqp#j#|
+|#pqqqp#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u8_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###q###j#|
+|#pqqqp#i#|
+|#pqqqp#j#|
+|#pqqqp#j#|
+|#pqqqp#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u8_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##q###|
+|#qjpqqqp#|
+| #jpqqqp#|
+|  #jqqqp#|
+|  #pqqqp#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u8_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##q###|
+|#qjpqqqp#|
+| #jpqqqp#|
+|  #jqqqp#|
+|  #pqqqp#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u8_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##q###|
+|#qjpqqqp#|
+| #jpqqqp#|
+|  #jqqqp#|
+|  #pqqqp#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u8_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##q###|
+|#qjpqqqp#|
+| #jpqqqp#|
+|  #jqqqp#|
+|  #pqqqp#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u8_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjpqqqp#|
+| #jpqqqp#|
+|  #jqqqp#|
+|  #pqqqp#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u8_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #pq#  #j#j##|
+|  #   #qq# #j#k## |
+| ######qq##j#k#   |
+|###kkkkppkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u8_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #pq#  #j#j##|
+|  #   #qq# #j#k## |
+| ######qq##j#k#   |
+|###kkkkppkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u8_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #pq#  #j#j##|
+|  #   #qq# #j#k## |
+| ######qq##j#k#   |
+|###kkkkppkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u8_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #pq#  #j#j##|
+|  #   #qq# #j#k## |
+| ######qq##j#k#   |
+|###kkkkppkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u8_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #pq#   ##j##|
+|  #   #qq#  ##k## |
+| ######qq####k#   |
+|###kkkkppkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u8_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u8_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u8_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u8_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u8_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u8_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u8_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u8_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u8_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u8_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u8_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###q###|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u8_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###q###|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u8_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###q###|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u8_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###q###|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u8_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###q###|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+|#pqqqp#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_8  (7x17, anchor 3,16)
+| #r### |
+| #jqqp#|
+| #jqqp#|
+| #jpp# |
+| #jp#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u9_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #%#klj##N#|
+|#####%###M#|
+| #%#%%%##N#|
+|####%%%##M#|
+| ###%%%##N#|
+|  ##%%%##j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u9_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #%#klj##N#|
+|#####%###M#|
+| #%#%%%##N#|
+|####%%%##M#|
+| ###%%%##N#|
+|  ##%%%##j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u9_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #%#klj##N#|
+|#####%###M#|
+| #%#%%%##N#|
+|####%%%##M#|
+| ###%%%##N#|
+|  ##%%%##j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u9_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #%#klj##N#|
+|#####%###M#|
+| #%#%%%##N#|
+|####%%%##M#|
+| ###%%%##N#|
+|  ##%%%##j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u9_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #%#klj##N#|
+|#####%###N#|
+| #%#%%%### |
+|####%%%##  |
+| ###%%%##  |
+|  ##%%%##  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u9_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###%###j#|
+|##%%%##i#|
+|##%%%##j#|
+|##%%%##j#|
+|##%%%##i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u9_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###%###j#|
+|##%%%##i#|
+|##%%%##j#|
+|##%%%##j#|
+|##%%%##i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u9_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###%###j#|
+|##%%%##i#|
+|##%%%##j#|
+|##%%%##j#|
+|##%%%##i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u9_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###%###j#|
+|##%%%##i#|
+|##%%%##j#|
+|##%%%##j#|
+|##%%%##i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u9_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###%###j#|
+|##%%%##i#|
+|##%%%##j#|
+|##%%%##j#|
+|##%%%##i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u9_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##%###|
+|#qj#%%%##|
+| #j#%%%##|
+|  #j%%%##|
+|  ##%%%##|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u9_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##%###|
+|#qj#%%%##|
+| #j#%%%##|
+|  #j%%%##|
+|  ##%%%##|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u9_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##%###|
+|#qj#%%%##|
+| #j#%%%##|
+|  #j%%%##|
+|  ##%%%##|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u9_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##%###|
+|#qj#%%%##|
+| #j#%%%##|
+|  #j%%%##|
+|  ##%%%##|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u9_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qj#%%%##|
+| #j#%%%##|
+|  #j%%%##|
+|  ##%%%##|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u9_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      ##%#  #j#j##|
+|  #   #%%# #j#k## |
+| ######%%##j#k#   |
+|###kkkk##kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u9_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      ##%#  #j#j##|
+|  #   #%%# #j#k## |
+| ######%%##j#k#   |
+|###kkkk##kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u9_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      ##%#  #j#j##|
+|  #   #%%# #j#k## |
+| ######%%##j#k#   |
+|###kkkk##kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u9_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      ##%#  #j#j##|
+|  #   #%%# #j#k## |
+| ######%%##j#k#   |
+|###kkkk##kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u9_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      ##%#   ##j##|
+|  #   #%%#  ##k## |
+| ######%%####k#   |
+|###kkkk##kkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u9_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u9_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u9_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u9_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u9_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u9_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u9_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u9_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u9_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u9_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u9_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###%###|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u9_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###%###|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u9_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###%###|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u9_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###%###|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u9_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###%###|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+|##%%%##|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_9  (7x17, anchor 3,16)
+| #r### |
+| #j%%##|
+| #j%%##|
+| #j### |
+| #j##  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## u10_sword_0  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #J#klj##N#|
+|#II##J###M#|
+| #JIJJJI#N#|
+|#I#IJJJI#M#|
+| ##IJJJI#N#|
+|  #IJJJI#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u10_sword_1  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #J#klj##N#|
+|#II##J###M#|
+| #JIJJJI#N#|
+|#I#IJJJI#M#|
+| ##IJJJI#N#|
+|  #IJJJI#j#|
+|   #i#i# # |
+|    ##j#   |
+|   #j#j#   |
+|    # #    |
+
+## u10_sword_2  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #J#klj##N#|
+|#II##J###M#|
+| #JIJJJI#N#|
+|#I#IJJJI#M#|
+| ##IJJJI#N#|
+|  #IJJJI#j#|
+|   #i#i# # |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u10_sword_3  (11x14, anchor 5,13)
+|    ###    |
+|   #NMK##  |
+|  #N#l#KN# |
+|  ##k#j##M#|
+| #J#klj##N#|
+|#II##J###M#|
+| #JIJJJI#N#|
+|#I#IJJJI#M#|
+| ##IJJJI#N#|
+|  #IJJJI#j#|
+|   #i#i# # |
+|   #j##    |
+|   #j#j#   |
+|    # #    |
+
+## u10_sword_4  (11x14, anchor 5,13)
+|    ###  # |
+|   #NMK##M#|
+|  #N#l#K#N#|
+|  ##k#j#M# |
+| #J#klj##N#|
+|#II##J###N#|
+| #JIJJJI## |
+|#I#IJJJI#  |
+| ##IJJJI#  |
+|  #IJJJI#  |
+|   #i#i#   |
+|   #j#j#   |
+|   #j#j#   |
+|    # #    |
+
+## u10_spear_0  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###J###j#|
+|#IJJJI#i#|
+|#IJJJI#j#|
+|#IJJJI#j#|
+|#IJJJI#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u10_spear_1  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###J###j#|
+|#IJJJI#i#|
+|#IJJJI#j#|
+|#IJJJI#j#|
+|#IJJJI#i#|
+| #i#i##i#|
+|  ##j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u10_spear_2  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###J###j#|
+|#IJJJI#i#|
+|#IJJJI#j#|
+|#IJJJI#j#|
+|#IJJJI#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u10_spear_3  (9x14, anchor 4,13)
+|  ###  # |
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###J###j#|
+|#IJJJI#i#|
+|#IJJJI#j#|
+|#IJJJI#j#|
+|#IJJJI#i#|
+| #i#i##i#|
+| #j## #j#|
+| #j#j##j#|
+|  # #  # |
+
+## u10_spear_4  (9x16, anchor 4,15)
+|       # |
+|      #M#|
+|  ### #N#|
+| #NMK##M#|
+|#N#l#KNNN|
+| #k#j##j#|
+| #klj##i#|
+|###J###j#|
+|#IJJJI#i#|
+|#IJJJI#j#|
+|#IJJJI#j#|
+|#IJJJI#i#|
+| #i#i##i#|
+| #j#j##j#|
+| #j#j##j#|
+|  # #  # |
+
+## u10_archer_0  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##J###|
+|#qjIJJJI#|
+| #jIJJJI#|
+|  #jJJJI#|
+|  #IJJJI#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u10_archer_1  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##J###|
+|#qjIJJJI#|
+| #jIJJJI#|
+|  #jJJJI#|
+|  #IJJJI#|
+|   #i#i# |
+|    ##j# |
+|   #j#j# |
+|    # #  |
+
+## u10_archer_2  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##J###|
+|#qjIJJJI#|
+| #jIJJJI#|
+|  #jJJJI#|
+|  #IJJJI#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u10_archer_3  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj##J###|
+|#qjIJJJI#|
+| #jIJJJI#|
+|  #jJJJI#|
+|  #IJJJI#|
+|   #i#i# |
+|   #j##  |
+|   #j#j# |
+|    # #  |
+
+## u10_archer_4  (9x14, anchor 4,13)
+|    ###  |
+|   #edK# |
+| ##N#l#K#|
+|#j##k#j# |
+|#rj#klj# |
+|#qj#NqqN#|
+|#qjIJJJI#|
+| #jIJJJI#|
+|  #jJJJI#|
+|  #IJJJI#|
+|   #i#i# |
+|   #j#j# |
+|   #j#j# |
+|    # #  |
+
+## u10_cav_0  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #IJ#  #j#j##|
+|  #   #JJ# #j#k## |
+| ######JJ##j#k#   |
+|###kkkkIIkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u10_cav_1  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #IJ#  #j#j##|
+|  #   #JJ# #j#k## |
+| ######JJ##j#k#   |
+|###kkkkIIkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#jj#jj#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u10_cav_2  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #IJ#  #j#j##|
+|  #   #JJ# #j#k## |
+| ######JJ##j#k#   |
+|###kkkkIIkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u10_cav_3  (18x13, anchor 9,12)
+|       ##       # |
+|      #NM#     #M#|
+|      #Nl#    #N# |
+|      #k##   #j## |
+|      #IJ#  #j#j##|
+|  #   #JJ# #j#k## |
+| ######JJ##j#k#   |
+|###kkkkIIkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #jjj# #jjj#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u10_cav_4  (18x16, anchor 9,15)
+|              #   |
+|             #M#  |
+|            #N#   |
+|       ##  #j#    |
+|      #NM##j#  #  |
+|      #Nl# #  #j# |
+|      #k##   #j## |
+|      #IJ#   ##j##|
+|  #   #JJ#  ##k## |
+| ######JJ####k#   |
+|###kkkkIIkkkkk#   |
+| ###jjjjjjjjjj#   |
+|  ##j#j###j#j#    |
+|   #j#j# #j#j#    |
+|   ##### #####    |
+|    # #   # #     |
+
+## u10_ram_0  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u10_ram_1  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u10_ram_2  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ####i######i### |
+|   ###      ###  |
+|    #        #   |
+
+## u10_ram_3  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+| ############### |
+|#K#jjjjjjjjjjjj##|
+| ############### |
+|   ##i#    #i##  |
+|   ###      ###  |
+|    #        #   |
+
+## u10_ram_4  (17x11, anchor 8,10)
+|  #############  |
+| ##jjjjjjjjjjj## |
+| #iiiiiiiiiiiii# |
+|  #i##########i# |
+|  #j#        #j# |
+|   #          #  |
+|                 |
+| ############### |
+|#K#j#ijjjjjji#j##|
+| ############### |
+|    #        #   |
+
+## u10_catapult_0  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u10_catapult_1  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u10_catapult_2  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u10_catapult_3  (16x11, anchor 8,10)
+|   #     #      |
+|  #j#   #j#     |
+| #MKj#  #j#     |
+| #K##j# #j#     |
+|  #  #j##j#     |
+|      #j#j#     |
+| #######jj##### |
+|#iiiiiiiiiiiiii#|
+|#jjjjjjjjjjjjjj#|
+| ##i########i## |
+| ###        ### |
+
+## u10_catapult_4  (18x13, anchor 9,12)
+|                 #|
+|                #M|
+|         #     #j#|
+|        #j#   #j# |
+|        #j#  #j#  |
+|        #j# #j#   |
+|        #j##j#    |
+|        #j#j#     |
+| ########jj####   |
+|#iiiiiiiiiiiiii#  |
+|#jjjjjjjjjjjjjj#  |
+| ##i########i##   |
+| ###        ###   |
+
+## u10_settler_0  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###J###|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u10_settler_1  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###J###|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+| #i#i# |
+|  ##j# |
+| #j#j# |
+|  # #  |
+
+## u10_settler_2  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###J###|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## u10_settler_3  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###J###|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+| #i#i# |
+| #j##  |
+| #j#j# |
+|  # #  |
+
+## u10_settler_4  (7x14, anchor 3,13)
+|  ###  |
+| #qqr# |
+|#rrqrr#|
+| #k#j# |
+| #klj# |
+|###J###|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+|#IJJJI#|
+| #i#i# |
+| #j#j# |
+| #j#j# |
+|  # #  |
+
+## banner_10  (7x17, anchor 3,16)
+| #r### |
+| #jJJI#|
+| #jJJI#|
+| #jII# |
+| #jI#  |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+| #j#   |
+|#KKK#  |
+
+## wall_palisade  (10x10, anchor 5,9)
+| #  #  #  |
+|#i##i##i# |
+|#i##i##i# |
+|#j##j##j# |
+|#j##j##j# |
+|#ji#ji#ji#|
+|#j##j##j# |
+|#j##j##j# |
+|#j##j##j# |
+| #  #  #  |
+
+## wall_breach  (10x5, anchor 5,4)
+|    ##    |
+| ###NK##  |
+|#NM##M#N# |
+| #KK##K## |
+|#J## #J#J#|
+
+## bridge  (10x7, anchor 5,6)
+| #      # |
+|#i#    #i#|
+|#j# #  #j#|
+|#j##i##ij#|
+|#jjjjjjjj#|
+|#iiiiiiii#|
+| ######## |
+
+## tree_pine  (11x14, anchor 5,13)
+|     #     |
+|    #d#    |
+|   #ddd#   |
+|  #edede#  |
+| #eeedddd# |
+|#eeeeddddd#|
+| ####dd### |
+|  #eeeddd# |
+| #eeeeddd# |
+|  ###dd##  |
+|   #dddd#  |
+|    #j##   |
+|    #i#    |
+|    ###    |
+
+## tree_oak  (9x13, anchor 4,12)
+|  #      |
+| #e#  #  |
+|#ede##e# |
+|#ddd#ede#|
+| #d#eddd#|
+|  #eded# |
+|  #ddd#  |
+|   #d#   |
+|   #d#   |
+|   #j#   |
+|   #i#   |
+|   ###   |
+|  #####  |
+
+## shrub  (7x6, anchor 3,5)
+|   #   |
+|  #e#  |
+| #d#d# |
+|#edded#|
+| #d#d# |
+|  # #  |
+
+## rock  (8x6, anchor 4,5)
+|   ###  |
+|  #NMK# |
+| #MNMKM#|
+| #KM#KJ#|
+|#J##K##J|
+| #  #  #|
+
+## flowers  (7x4, anchor 3,3)
+| # # # |
+|#y#s#y#|
+|#d#d#d#|
+| #d#d# |
+
+## reeds  (7x8, anchor 3,7)
+| # # # |
+|#d#d#d#|
+|#d#d#d#|
+|#dedede|
+|#d#d#d#|
+|#e#e#e#|
+| #c#c# |
+|  # #  |
+
+## arrow  (8x2, anchor 0,1)
+|jiiiijjN|
+|OO     M|
+
+## rock_shot  (6x6, anchor 3,5)
+|  ##  |
+| #NM# |
+|#NMKK#|
+| #MKK#|
+|#J#J#J|
+| #J#J#|
+
+## blood0  (6x3, anchor 3,2)
+|  v v |
+| wuwuw|
+|u     |
+
+## blood1  (7x3, anchor 3,2)
+|  v v  |
+| wuwuw |
+|uu u  v|
+
+## scorch  (7x4, anchor 3,3)
+| L   K |
+| L L L |
+|KLKLKLK|
+|K  L  K|
+
+## corpse_unit  (12x5, anchor 6,4)
+|    ##      |
+| ###jj##### |
+|#lkjjj#jjjM#|
+| ###i#i#### |
+|    # #     |
+
+## corpse_animal  (9x4, anchor 4,3)
+| #####   |
+|#jjkjj## |
+| ##j#i###|
+|   # # # |
+
+## campfire0  (8x8, anchor 4,7)
+|    #   |
+|   #r#  |
+|  #s#   |
+|  ####  |
+| #rsrq# |
+| ##rqr# |
+|#jijiji#|
+|########|
+
+## campfire1  (8x8, anchor 4,7)
+|   #r#  |
+|  #s#   |
+|   #    |
+|  ##### |
+| #rsrqw#|
+| ##rqr# |
+|#jijiji#|
+|########|
+
+## campfire2  (8x7, anchor 4,6)
+|    #   |
+|  ##r#  |
+| #ws##  |
+| #rsrq# |
+| ##rqrw#|
+|#jijiji#|
+|########|

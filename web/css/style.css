@@ -1,0 +1,155 @@
+/* MicroEmpires — parchment-dark UI, micro-pixel flavour. */
+:root {
+  --bg: #14110b;
+  --panel: #1d1812;
+  --panel2: #262017;
+  --ink: #e8dcc0;
+  --dim: #9a8d6f;
+  --gold: #edaa43;
+  --red: #e2603e;
+  --green: #78a450;
+  --blue: #4788a1;
+  --line: #3a3122;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: grid;
+  grid-template-areas:
+    "top top top"
+    "nations stage info"
+    "tick tick tick";
+  grid-template-columns: 230px 1fr 320px;
+  grid-template-rows: 42px 1fr 26px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 13px/1.5 "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow: hidden;
+}
+
+/* ---------- top bar ---------- */
+#topbar {
+  grid-area: top;
+  display: flex; align-items: center; gap: 14px;
+  padding: 0 10px;
+  background: var(--panel);
+  border-bottom: 2px solid var(--line);
+}
+.brand { font-weight: 700; letter-spacing: 2px; color: var(--gold); }
+.brand .sub { color: var(--dim); font-weight: 400; font-size: 11px; margin-left: 6px; }
+.datebox { display: flex; gap: 10px; color: var(--dim); }
+.datebox #date { color: var(--ink); }
+.speedbox, .toolbox { display: flex; gap: 4px; }
+button {
+  background: var(--panel2); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 4px;
+  padding: 3px 10px; cursor: pointer; font: inherit;
+}
+button:hover { border-color: var(--gold); color: var(--gold); }
+button.on { background: var(--gold); color: #221; border-color: var(--gold); font-weight: 700; }
+button.primary { background: var(--gold); color: #221; font-weight: 700; }
+.fps { margin-left: auto; color: var(--dim); font-size: 11px; min-width: 120px; text-align: right; }
+
+/* ---------- stage ---------- */
+#stage { grid-area: stage; position: relative; overflow: hidden; background: #0b1c2a; }
+#view {
+  position: absolute; inset: 0; margin: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: grab;
+}
+#view.drag { cursor: grabbing; }
+#minimap-wrap {
+  position: absolute; right: 10px; bottom: 10px;
+  border: 2px solid var(--line); background: #0008;
+  padding: 4px;
+}
+#minimap { display: block; image-rendering: pixelated; cursor: crosshair; }
+#mm-hint { color: var(--dim); font-size: 10px; text-align: center; margin-top: 3px; }
+
+/* ---------- sides ---------- */
+#nations { grid-area: nations; background: var(--panel); border-right: 2px solid var(--line); overflow-y: auto; }
+#nations h2, #info h2 { margin: 0; padding: 8px 10px; font-size: 12px; color: var(--dim); letter-spacing: 4px; border-bottom: 1px solid var(--line); }
+.nation-row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; cursor: pointer; border-bottom: 1px solid #241f16;
+}
+.nation-row:hover { background: var(--panel2); }
+.nation-row.sel { background: var(--panel2); box-shadow: inset 3px 0 0 var(--gold); }
+.nation-row.dead { opacity: 0.35; text-decoration: line-through; }
+.nflag { width: 14px; height: 14px; border: 1px solid #000; flex: none; }
+.nname { flex: 1; }
+.nctrl { font-size: 10px; color: var(--dim); }
+.nctrl[data-k="1"] { color: var(--green); }
+.nctrl[data-k="2"] { color: var(--blue); }
+#info { grid-area: info; background: var(--panel); border-left: 2px solid var(--line); overflow-y: auto; }
+#info-body { padding: 10px; }
+#info-body h3 { margin: 0 0 6px; color: var(--gold); }
+.kv { display: grid; grid-template-columns: 84px 1fr; gap: 2px 8px; margin: 8px 0; }
+.kv b { color: var(--dim); font-weight: 400; }
+.hint { color: var(--dim); }
+.tag { display: inline-block; padding: 0 6px; border-radius: 3px; font-size: 11px; background: var(--panel2); border: 1px solid var(--line); margin: 2px 2px 2px 0; }
+.tag.war { color: var(--red); border-color: var(--red); }
+.tag.ally { color: var(--green); border-color: var(--green); }
+.tag.warn { color: var(--gold); }
+.bar { height: 8px; background: #0006; border: 1px solid var(--line); position: relative; margin: 2px 0 6px; }
+.bar i { position: absolute; inset: 0; background: var(--green); }
+.bar.red i { background: var(--red); }
+.bar.gold i { background: var(--gold); }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+canvas.spark { width: 100%; height: 60px; background: #0004; border: 1px solid var(--line); }
+.logline { font-size: 11px; color: var(--dim); }
+.logline.ok { color: var(--green); }
+.logline.err { color: var(--red); }
+
+/* ---------- ticker ---------- */
+#ticker {
+  grid-area: tick;
+  overflow: hidden;
+  background: var(--panel);
+  border-top: 2px solid var(--line);
+  display: flex; align-items: center;
+}
+#ticker-inner { white-space: nowrap; padding: 0 12px; color: var(--dim); }
+#ticker-inner b { color: var(--ink); }
+
+/* ---------- toasts ---------- */
+#toasts { position: fixed; right: 340px; bottom: 40px; display: flex; flex-direction: column; gap: 6px; z-index: 50; }
+.toast {
+  background: var(--panel2); border: 1px solid var(--gold);
+  padding: 6px 12px; border-radius: 4px; max-width: 380px;
+  box-shadow: 0 4px 12px #000a;
+}
+.toast.bad { border-color: var(--red); }
+
+/* ---------- dialogs ---------- */
+dialog {
+  background: var(--panel); color: var(--ink);
+  border: 2px solid var(--gold); border-radius: 6px;
+  min-width: 380px; max-width: 560px;
+  padding: 0;
+}
+dialog::backdrop { background: #000c; }
+dialog h2 { margin: 0; padding: 10px 14px; background: var(--panel2); color: var(--gold); font-size: 15px; }
+dialog form, dialog .help-body { padding: 12px 14px; }
+dialog label { display: block; margin: 8px 0; }
+dialog label.row { display: flex; gap: 8px; align-items: center; }
+dialog input, dialog select, dialog textarea {
+  background: #0006; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 3px;
+  padding: 4px 8px; font: inherit; width: 100%;
+}
+dialog input[type=range] { padding: 0; }
+dialog .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+dialog menu { display: flex; justify-content: flex-end; gap: 8px; margin: 0; padding: 10px 14px; border-top: 1px solid var(--line); }
+dialog table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+dialog th, dialog td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+dialog th { color: var(--dim); font-weight: 400; }
+#form-takeover textarea { font: 12px/1.45 monospace; background: #0008; }
+.warn { color: var(--red); }
+.help-body p { margin: 8px 0; }
+
+@media (max-width: 900px) {
+  body { grid-template-columns: 180px 1fr 260px; }
+  #toasts { right: 270px; }
+}
